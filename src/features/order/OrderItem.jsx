@@ -1,8 +1,10 @@
-/* eslint-disable react/prop-types */
+import PropTypes from 'prop-types';
+
 import { formatCurrency } from '../../utils/helpers';
 
 function OrderItem({ item, isLoadingIngredients, ingredients }) {
   const { quantity, name, totalPrice } = item;
+  console.log(item);
 
   return (
     <li className="py-3">
@@ -15,5 +17,14 @@ function OrderItem({ item, isLoadingIngredients, ingredients }) {
     </li>
   );
 }
+
+OrderItem.propTypes = {
+  item: PropTypes.object,
+  quantity: PropTypes.number,
+  ingredients: PropTypes.array,
+  isLoadingIngredients: PropTypes.bool,
+  totalPrice: PropTypes.number,
+  name: PropTypes.string,
+};
 
 export default OrderItem;
