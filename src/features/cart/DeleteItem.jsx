@@ -1,4 +1,4 @@
-/* eslint-disable react/prop-types */
+import PropTypes from 'prop-types';
 import { useDispatch } from 'react-redux';
 import Button from '../../ui/Button';
 import { deleteItem } from './cartSlice';
@@ -12,5 +12,9 @@ function DeleteItem({ pizzaId }) {
     </Button>
   );
 }
+
+DeleteItem.propTypes = {
+  pizzaId: PropTypes.number,
+};
 
 export default DeleteItem;

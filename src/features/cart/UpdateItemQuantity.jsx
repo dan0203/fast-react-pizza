@@ -1,4 +1,4 @@
-/* eslint-disable react/prop-types */
+import PropTypes from 'prop-types';
 import { useDispatch } from 'react-redux';
 import Button from '../../ui/Button';
 import { decreaseItemQuantity, increaseItemQuantity } from './cartSlice';
@@ -26,5 +26,10 @@ function UpdateItemQuantity({ pizzaId, currentQuantity }) {
     </div>
   );
 }
+
+UpdateItemQuantity.propTypes = {
+  pizzaId: PropTypes.number,
+  currentQuantity: PropTypes.number,
+};
 
 export default UpdateItemQuantity;
